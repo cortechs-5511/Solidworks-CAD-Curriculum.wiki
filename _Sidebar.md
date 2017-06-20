@@ -9,9 +9,9 @@ Introduction Level
    * [Fixing Units / Modifying Settings]
    * [Importing Downloaded Models (All vendors)]
 * [Getting to Know the Environment](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-to-Know-the-Environment)
-   * [Planes]
-   * [Points and the Origin]
-   * [Views]
+   * [Planes](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-to-Know-the-Environment)
+   * [Points and the Origin](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-to-Know-the-Environment)
+   * [Views](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-to-Know-the-Environment)
 * [Your First Sketch](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Sketch)
    * [Basic Draw Tools](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Sketch)
    * [Smart Dimension](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Sketch)
