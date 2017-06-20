@@ -13,15 +13,15 @@ Introduction Level
    * [Points and the Origin]
    * [Views]
 * [Your First Sketch](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Sketch)
-   * [Basic Draw Tools]
-   * [Smart Dimension]
-   * [Relations]
-   * [Sketching Best Practices]
+   * [Basic Draw Tools](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Sketch)
+   * [Smart Dimension](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Sketch)
+   * [Relations](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Sketch)
+   * [Sketching Best Practices](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Sketch)
 * [Your First Solid Body](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Solid-Body)
-   * [Extruded Boss/Base]
-   * [Extruded Cut]
-   * [Solid Bodies Best Practices]
+   * [Extruded Boss/Base](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Solid-Body)
+   * [Extruded Cut](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Solid-Body)
+   * [Solid Bodies Best Practices](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Solid-Body)
 * [Your First Assembly](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Assembly)
-   * [Inserting Components]
-   * [Mating Components]
-   * [Assembly Best Practices]
+   * [Inserting Components](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Assembly)
+   * [Mating Components](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Assembly)
+   * [Assembly Best Practices](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Your-First-Assembly)
