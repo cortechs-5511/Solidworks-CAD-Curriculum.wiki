@@ -1,4 +1,4 @@
-* Introduction Level
+Introduction Level
     * Getting Started
         * What is CAD?
         * Installing SOLIDWORKS
