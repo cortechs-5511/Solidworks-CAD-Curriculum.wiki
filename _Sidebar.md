@@ -6,8 +6,8 @@ Introduction Level
    * [Installing SOLIDWORKS](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-Started#installing-solidworks)
    * [Connecting to the Team GrabCAD](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-Started#connecting-to-grabcad)
    * [Adding "FRC Templates"](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-Started#adding-frc-templates)
-   * [Fixing Units / Modifying Settings]
-   * [Importing Downloaded Models (All vendors)]
+   * [Fixing Units / Modifying Settings](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-Started#adding-frc-templates)
+   * [Importing Downloaded Models (All vendors)](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-Started#adding-frc-templates)
 * [Getting to Know the Environment](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-to-Know-the-Environment)
    * [Planes](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-to-Know-the-Environment)
    * [Points and the Origin](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-to-Know-the-Environment)
