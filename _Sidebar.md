@@ -1,7 +1,7 @@
 [Home](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki)
 
 Introduction Level
-* [Getting Started]
+* [Getting Started](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-Started)
    * What is CAD?
    * Installing SOLIDWORKS
    * Connecting to the Team GrabCAD
