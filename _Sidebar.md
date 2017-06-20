@@ -1,6 +1,6 @@
 * Introduction Level
- * Getting Started
- * What is CAD?
+    * Getting Started
+* What is CAD?
 * Installing SOLIDWORKS
 * Connecting to the Team GrabCAD
 * Adding "FRC Templates"
