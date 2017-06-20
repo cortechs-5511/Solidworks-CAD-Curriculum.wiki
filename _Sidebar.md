@@ -8,7 +8,7 @@ Introduction Level
    * Adding "FRC Templates"
    * Fixing Units / Modifying Settings
    * Importing Downloaded Models (All vendors)
-* [Getting to Know the Environment]
+* [Getting to Know the Environment](https://github.com/cortechs-5511/Solidworks-CAD-Curriculum/wiki/Getting-to-Know-the-Environment)
    * Planes
    * Points and the Origin
    * Views
